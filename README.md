@@ -1,3 +1,8 @@
+## Hello, I'm Rodrigo Lopes!
+
+I'm taking a Computer Science and Engineering degree at Instituto Superior Técnico, Lisbon. Currently, I'm at 2nd year of my studies.
+
+Here I store my past projects long the course and other cool stuff. Feel free to explore! 🚀
 
 # 💻 Tech Stack:
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
